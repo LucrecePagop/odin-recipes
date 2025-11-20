@@ -1,1 +1,2 @@
 # odin-recipes
+This project aims to help me master the use of HTML, CSS and Github in order to create a website. It will also help me to acquire the basic skills necessary to understand and modify the construction of a website for private purposes such as implementing a good tracking and performing a data analysis
